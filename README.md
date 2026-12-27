@@ -36,6 +36,8 @@ A bilingual reference for drainage, sewer maintenance and pest inspection in Fuj
 
 ## أدلة المناطق | Property and area guides
 
+[دليل المناطق التفصيلي ومصفوفة اختيار الخدمة / Detailed area directory and service selection matrix](AREA-DIRECTORY.md)
+
 - **دبا الفجيرة | Dibba Al Fujairah:** [دليل مستقل للصرف والآفات / local guide](https://mustafahhvghmu-lmpoq.wordpress.com/dibba-fujairah-drainage-pest-guide/). صف موقع العقار وطريقة دخول فريق المعاينة، خصوصاً إن كانت هناك خزانات خاصة أو مسارات تصريف خارجية.
 - **قدفع ومربح | Qidfa and Mirbah:** [دليل عقاري محلي / local property guide](https://mustafahhvghmu-lmpoq.wordpress.com/qidfa-mirbah-fujairah-property-services-guide/). دوّن توقيت الروائح أو ظهور الحشرات بالنسبة للأمطار والرطوبة وأعمال الصيانة.
 - **مدينة الفجيرة وبقية المناطق | Fujairah City and other districts:** [الدليل العام للمناطق / general area directory](https://mustafahhvghmu-lmpoq.wordpress.com/fujairah-areas-guide/). استخدم اسم الحي عند التواصل؛ لا يعني الرابط وجود فرع أو صفحة مستقلة لكل حي. Confirm the property's location and availability first, rather than assuming a local branch.
