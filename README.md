@@ -66,6 +66,10 @@ A bilingual reference for drainage, sewer maintenance and pest inspection in Fuj
 
 **السلامة / Safety:** إذا ارتدت مياه الصرف، أوقف استخدام المياه وتجنّب ملامسة المياه الملوثة. غادر المكان عند وجود رائحة غاز شديدة، واطلب المساعدة من مكان آمن. لا تدخل غرفة تفتيش أو خزاناً. لا تخلط المنظفات أو تستخدم مبيدات دون تقييم مناسب. / Stop water use during sewage backflow, avoid contact with contaminated water, leave areas with strong gas odours and seek emergency assistance from a safe location. Never enter chambers or tanks or mix chemicals. Do not apply pesticides without appropriate assessment.
 
+## محتوى مرئي من مأرب المدينة | Related visual guidance
+
+- **Pinterest — [فحص النمل الأبيض في الفجيرة: علامات الإصابة في الخشب والجدران](https://www.pinterest.com/pin/1121537113495471776/)**. منشور تعليمي لحساب مأرب المدينة الرسمي (@marabelmadennhp)، يوضح تسجيل موضع الأنفاق الطينية والأجنحة وتوثيق العلامات دون إتلافها قبل المعاينة. الصورة توضيحية وليست توثيقاً لحادثة ميدانية. / Official educational Pin about noting termite indicators and documenting evidence before inspection. The visual is illustrative, not field evidence. يرتبط المنشور بصف فحص النمل الأبيض في جدول الخدمات أعلاه. / See the termite-inspection row above.
+
 ## الروابط الرسمية | Official destinations
 
 - [الموقع المكمل لأبوظبي وعجمان وأم القيوين والفجيرة | Four-emirate site](https://mustafahhvghmu-lmpoq.wordpress.com/)
