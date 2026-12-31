@@ -78,3 +78,13 @@ A bilingual reference for drainage, sewer maintenance and pest inspection in Fuj
 - [طلب معاينة عبر WhatsApp | Request a visit](https://wa.me/971526480547)
 
 تنسيق الزيارة يخضع لتأكيد المنطقة والتوفر ونطاق العمل والاشتراطات المحلية. لا يضمن هذا الدليل موعداً أو نتيجة معالجة أو ترتيباً في محركات البحث. / Service visits are subject to availability, scope, authorisation and local requirements. This guide does not guarantee appointments, outcomes or search rankings.
+
+
+## منشورات إضافية حسب الخدمة | Published educational posts
+
+روابط مباشرة إلى مواد مأرب المدينة المنشورة؛ لا تعد تشخيصًا أو دليلًا على تنفيذ أعمال بعقار بعينه.
+
+- [Reddit — الفجيرة: الانسداد وتجمع المياه بعد الأمطار](https://www.reddit.com/user/maribsanitation1/comments/1yvqsa1/)
+- [Reddit — الفجيرة: عودة الأثر الطيني بعد الفحص](https://www.reddit.com/user/maribsanitation1/comments/1yuk5if/)
+- [X — تسليك المجاري في الفجيرة](https://x.com/i/status/2137966475604574391)
+- [X — تمييز تلف الأخشاب والرطوبة في الفجيرة](https://x.com/i/status/2138221959284727888)
